@@ -1,0 +1,56 @@
+
+/* ミ男マッチング診断 共通デザイン */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 24px 18px;
+  background-color: #ffbd59;
+  color: #171717;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+h1, h2 {
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 28px;
+  letter-spacing: 2px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: #171717;
+  text-decoration: none;
+}
+
+.question {
+  max-width: 500px;
+  margin: 30px auto;
+}
+
+.answer {
+  display: block;
+  margin: 18px auto;
+  max-width: 420px;
+}
+
+.answer img {
+  width: 100%;
+  display: block;
+}
+

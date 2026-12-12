@@ -39,7 +39,26 @@ main {
   height: auto;
   margin: 0 auto 30px;
 }
+/* 質問テキストボックス */
+.question-box {
+  width: 80%;
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 25px 20px;
+  box-sizing: border-box;
+  background: rgba(20, 20, 20, 0.85);
+  border: 1px solid #b6a477;
+  border-radius: 4px;
+  text-align: center;
+}
 
+.question-box p {
+  margin: 0;
+  color: #f2eadb;
+  font-size: 18px;
+  line-height: 1.8;
+  font-family: serif;
+}
 /* 見出し */
 h2 {
   font-size: 24px;
@@ -126,6 +145,13 @@ p {
     本編話＋番外編の中から<br>
     あなたにぴったりの話を探そう！
   </p>
+
+  <!-- 質問テキストボックス -->
+<div class="question-box">
+  <p id="question">
+    今の気分に合っているのは？
+  </p>
+</div>
 
   <!-- A・B選択ボタン -->
   <div class="choices">

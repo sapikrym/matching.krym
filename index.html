@@ -1,25 +1,133 @@
 
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ミアレ男マッチング診断</title>
+
+<style>
+
+/* ページ全体 */
+body {
+  margin: 0;
+  padding: 30px 20px;
+  background-color: #FFBD59;
+  background-image: url("images/Kopfkino.png");
+  background-repeat: repeat-y;
+  background-position: center top;
+  background-size: 100% auto;
+  color: #292929;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+/* メイン部分 */
+main {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* ロゴ画像 */
+.top-image {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  margin: 0 auto 30px;
+}
+
+/* 見出し */
+h2 {
+  font-size: 24px;
+  margin: 25px 0 15px;
+}
+
+/* 説明文 */
+p {
+  font-size: 16px;
+  line-height: 1.8;
+  margin: 15px 0;
+}
+
+/* A・Bボタン */
+.choices {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin: 30px auto;
+}
+
+.choices img {
+  display: block;
+  width: 60px;
+  height: auto;
+}
+
+/* 会場に戻る画像 */
+.back-link {
+  margin: 50px auto 20px;
+}
+
+.back-link img {
+  display: block;
+  width: 180px;
+  max-width: 70%;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* スマートフォン */
+@media (max-width: 768px) {
+  body {
+    padding: 20px 12px;
+    background-size: 100% auto;
+  }
+
+  h2 {
+    font-size: 21px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+
+  .choices {
+    gap: 20px;
+  }
+
+  .choices img {
+    width: 60px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
 <main>
 
-  <!-- トップ画像 -->
+  <!-- トップロゴ -->
   <img
     src="images/logo.top.png"
     alt="ミアレ男マッチング診断"
     class="top-image"
   >
 
+  <!-- 診断案内 -->
   <h2>マッチング診断</h2>
 
   <p>
-    本編62話+番外編の中からあなたにぴったりの話を探そう！
+    本編62話＋番外編の中から<br>
+    あなたにぴったりの話を探そう！
   </p>
 
-  <!-- 質問 -->
-  <p>
-    夢小説で好きな関係は？
-  </p>
-  
-  <!-- A・Bの選択肢 -->
+  <!-- A・B選択ボタン -->
   <div class="choices">
 
     <a href="question/a.html">
@@ -35,8 +143,14 @@
   <!-- ピクスク会場に戻る -->
   <div class="back-link">
     <a href="ピクスク会場のURL">
-      <img src="images/picsqback.png" alt="ピクスク会場に戻る">
+      <img
+        src="images/picsqback.png"
+        alt="ピクスク会場に戻る"
+      >
     </a>
   </div>
 
 </main>
+
+</body>
+</html>

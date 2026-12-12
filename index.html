@@ -4,43 +4,57 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>ミアレ男マッチング診断</title>
 
 <style>
+/* ページ全体 */
 body {
+  margin: 0;
+  padding: 35px 12%;
+  box-sizing: border-box;
+
   background-color: #FFBD59;
   background-image: url("images/Kopfkino.png");
-  background-size: cover;
-  background-position: center;
+  background-size: 100% auto;
+  background-position: center top;
   background-repeat: repeat-y;
-  background-attachment: fixed;
+  background-attachment: scroll;
+
   color: #292929;
   font-family: sans-serif;
-  margin: 0;
-  padding: 30px 20px;
-}
-  
-header {
-  border-bottom: 1px solid #999;
-  padding-bottom: 15px;
 }
 
-h1 {
-  font-size: 32px;
+/* 文字を載せる場所 */
+main {
+  position: relative;
+  z-index: 1;
+
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 25px 20px;
+
+  color: #292929;
 }
 
-.fixed-image {
-  position: fixed;
-  right: 15px;
-  bottom: 15px;
-  width: 100px;
-  z-index: 10;
-  pointer-events: none;
+/* 見出し */
+h2 {
+  font-size: 28px;
+  text-align: center;
 }
 
-@media (max-width: 768px) {
+/* スマホ表示 */
+@media (max-width: 600px) {
   body {
-    background-attachment: scroll;
+    padding: 25px 11%;
+  }
+
+  main {
+    padding: 20px 10px;
+  }
+
+  h2 {
+    font-size: 24px;
   }
 }
 </style>
@@ -50,10 +64,11 @@ h1 {
 
 <main>
   <h2>マッチング診断</h2>
-  <p>本編62話+番外編の中からあなたにぴったりの話を探そう！</p>
+
+  <p>
+    本編62話+番外編の中からあなたにぴったりの話を探そう！
+  </p>
 </main>
 
 </body>
 </html>
-
-

@@ -62,33 +62,38 @@ main {
 }
 
 
-/* もう一度遊ぶ画像 */
-.oncemore-link {
-  margin: 50px auto 20px;
+/* 2つのバナーを横並び */
+.back-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  max-width: 500px;
+  margin: 40px auto;
 }
 
-.oncemore-link img {
+.back-buttons a {
   display: block;
-  width: 300px;
-  max-width: 100%;
-  height: auto;
-  margin: 0 auto;
-  object-fit: contain;
+  width: 50%;
 }
 
-  /* 会場に戻る画像 */
-.back-link {
-  margin: 50px auto 20px;
-}
-
-.back-link img {
+.back-buttons img {
   display: block;
-  width: 300px;
-  max-width: 100%;
+  width: 100%;
   height: auto;
-  margin: 0 auto;
 }
 
+/* スマホ */
+@media (max-width: 768px) {
+  .back-buttons {
+    gap: 8px;
+  }
+
+  .back-buttons a {
+    width: 48%;
+  }
+  
 /* Xにシェア */
 .share-x-button {
   display: block;
@@ -161,24 +166,20 @@ main {
   >
 </a>
 
+<!-- 戻るボタン横並び -->
+<div class="back-buttons">
+
   <!-- もう一度遊ぶ -->
-  <div class="oncemore-link">
-    <a href="https://sapikrym.github.io/matching.krym/">
-      <img
-  src="images/once more.png"display:inline-block
-  alt="もう一度遊ぶ"
->
-    </a>
-  </div>
-<!-- 会場にもどる -->
-  <div class="back-link">
-    <a href="https://pictsquare.net/events/confirm_stage2/qyf8v9g9mfrhl5sdm0ug50rk41wg8sf0">
-      <img
-  src="images/picsqback.png"display:inline-block
-  alt="会場にもどる"
->
-    </a>
-  </div>
+  <a href="https://sapikrym.github.io/matching.krym/">
+    <img src="images/once more.png" alt="もう一度遊ぶ">
+  </a>
+
+  <!-- 会場にもどる -->
+  <a href="https://pictsquare.net/events/confirm_stage2/qyf8v9g9mfrhl5sdm0ug50rk41wg8sf0">
+    <img src="images/picsqback.png" alt="会場にもどる">
+  </a>
+
+</div>
     
 
 </main>

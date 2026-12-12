@@ -1,0 +1,191 @@
+
+
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ミアレ男マッチング診断</title>
+
+<style>
+
+/* ページ全体 */
+body {
+  margin: 0;
+  padding: 30px 20px;
+  background-color: #FFBD59;
+  background-image: url("images/Kopfkino.png");
+  background-repeat: repeat-y;
+  background-position: center top;
+  background-size: 100% auto;
+  color: #292929;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+/* メイン部分 */
+main {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* 結果テキストボックス */
+.result-box {
+  width: 80%;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 25px 20px;
+  box-sizing: border-box;
+  background: rgba(20, 20, 20, 0.85);
+  border: 1px solid #b6a477;
+  border-radius: 4px;
+}
+
+.result-box p {
+  margin: 0;
+  color: #f2eadb;
+  font-size: 18px;
+  line-height: 1.8;
+  font-family: sans-serif;
+}
+
+  /* 小説の表紙画像 */
+.result-box img {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  margin: 0 auto 15px;
+  object-fit: contain;
+}
+
+
+/* 2つのバナーを横並び */
+.back-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  max-width: 500px;
+  margin: 40px auto;
+}
+
+.back-buttons a {
+  display: block;
+  width: 100%;
+}
+
+.back-buttons img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* スマホ */
+@media (max-width: 768px) {
+  .back-buttons {
+    gap: 8px;
+  }
+
+  .back-buttons a {
+    width: 100%;
+  }
+  
+/* Xにシェア */
+.share-x-button {
+  display: block;
+  width: 200px;
+  max-width: 80%;
+  height: auto;
+  margin: 20px auto;
+  object-fit: contain;
+}
+
+
+/* スマートフォン */
+@media (max-width: 768px) {
+  .result-box img {
+    width: 85%;
+    max-width: 250px;
+  }
+
+  .result-box {
+    width: 90%;
+    padding: 22px 15px;
+  }
+
+  .result-box p {
+    font-size: 17px;
+  }
+
+  .choices {
+    gap: 20px;
+  }
+
+  .choices img {
+    width: 60px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<main>
+
+  <!-- 結果テキストボックス -->
+  <div class="result-box">
+    <p id="result">
+      <a href="https://www.pixiv.net/novel/show.php?id=27373916">
+      <img
+  src="images/miotoko.jpg"
+  alt=">新米夫婦、初めての喧嘩。"
+></a>
+     <br>
+      <font size="5">新米夫婦、初めての喧嘩。</font>
+    </p>
+
+   <br><font color=fffff>隠し事をしてたカラスバに怒った夢主は、一週間冷たい態度。
+    <br>おしどり夫婦が互いに仲直りしようと奮闘する話。
+    <br>マスカットさんも出るよ！
+  </font></p>
+
+    </div>
+    <a
+  href="https://twitter.com/intent/tweet?text=ミアレ男マッチング診断の結果は『新米夫婦、初めての夫婦喧嘩。』でした！&url=https%3A%2F%2Fsapikrym.github.io%2Fmatching.krym%2F"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <img
+    src="images/share-x.png"
+    alt="Share on X"
+    class="share-x-button"
+  >
+</a>
+</div>
+
+  <!-- 戻るボタン横並び -->
+<div class="back-buttons">
+
+  <!-- もう一度遊ぶ -->
+  <a href="https://sapikrym.github.io/matching.krym/">
+    <img src="images/once more.png" alt="もう一度遊ぶ">
+  </a>
+
+  <!-- 会場にもどる -->
+  <a href="https://pictsquare.net/events/confirm_stage2/qyf8v9g9mfrhl5sdm0ug50rk41wg8sf0">
+    <img src="images/picsqback.png" alt="会場にもどる">
+  </a>
+</div>
+    
+
+</main>
+
+</body>
+</html>

@@ -1,4 +1,6 @@
 
+
+
 <!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -51,39 +53,54 @@ main {
   font-family: sans-serif;
 }
 
-
-/* もう一度遊ぶ画像 */
-.oncemore-link {
-  margin: 50px auto 20px;
-}
-
-.oncemore-link img {
+  /* 小説の表紙画像 */
+.result-box img {
   display: block;
-  width: 300px;
-  max-width: 100%;
+  width: 100%;
+  max-width: 300px;
   height: auto;
-  margin: 0 auto;
+  margin: 0 auto 15px;
   object-fit: contain;
 }
 
-  /* 会場に戻る画像 */
-.back-link {
-  margin: 50px auto 20px;
+
+/* 2つのバナーを横並び */
+.back-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  width: 100%;
+  max-width: 500px;
+  margin: 40px auto;
 }
 
-.back-link img {
+.back-buttons a {
   display: block;
-  width: 300px;
-  max-width: 100%;
-  height: auto;
-  margin: 0 auto;
+  width: 100%;
 }
 
+.back-buttons img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* スマホ */
+@media (max-width: 768px) {
+  .back-buttons {
+    gap: 8px;
+  }
+
+  .back-buttons a {
+    width: 100%;
+  }
+  
 /* Xにシェア */
 .share-x-button {
   display: block;
-  width: 300px;
-  max-width: 100%;
+  width: 200px;
+  max-width: 80%;
   height: auto;
   margin: 20px auto;
   object-fit: contain;
@@ -92,9 +109,9 @@ main {
 
 /* スマートフォン */
 @media (max-width: 768px) {
-  body {
-    padding: 20px 12px;
-    background-size: 100% auto;
+  .result-box img {
+    width: 85%;
+    max-width: 250px;
   }
 
   .result-box {
@@ -122,7 +139,7 @@ main {
 
 <main>
 
-  <!-- 結果テキストボックス -->
+    <!-- 結果テキストボックス -->
   <div class="result-box">
     <p id="result">
       <a href="https://www.pixiv.net/novel/show.php?id=26669612">
@@ -151,25 +168,7 @@ main {
     class="share-x-button"
   >
 </a>
-
-  <!-- もう一度遊ぶ -->
-  <div class="oncemore-link">
-    <a href="https://sapikrym.github.io/matching.krym/">
-      <img
-  src="images/once more.png"
-  alt="もう一度遊ぶ"
->
-    </a>
-  </div>
-<!-- 会場にもどる -->
-  <div class="back-link">
-    <a href="https://pictsquare.net/events/confirm_stage2/qyf8v9g9mfrhl5sdm0ug50rk41wg8sf0">
-      <img
-  src="images/picsqback.png"
-  alt="会場にもどる"
->
-    </a>
-  </div>
+</div>
     
 
 </main>

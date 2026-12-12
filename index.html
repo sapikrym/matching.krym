@@ -1,74 +1,37 @@
 
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>ミアレ男マッチング診断</title>
-
-<style>
-/* ページ全体 */
-body {
-  margin: 0;
-  padding: 35px 12%;
-  box-sizing: border-box;
-
-  background-color: #FFBD59;
-  background-image: url("images/Kopfkino.png");
-  background-size: 100% auto;
-  background-position: center top;
-  background-repeat: repeat-y;
-  background-attachment: scroll;
-
-  color: #292929;
-  font-family: sans-serif;
-}
-
-/* 文字を載せる場所 */
-main {
-  position: relative;
-  z-index: 1;
-
-  max-width: 800px;
-  margin: 0 auto;
-  padding: 25px 20px;
-
-  color: #292929;
-}
-
-/* 見出し */
-h2 {
-  font-size: 28px;
-  text-align: center;
-}
-
-/* スマホ表示 */
-@media (max-width: 600px) {
-  body {
-    padding: 25px 11%;
-  }
-
-  main {
-    padding: 20px 10px;
-  }
-
-  h2 {
-    font-size: 24px;
-  }
-}
-</style>
-</head>
-
-<body>
-
 <main>
+
+  <!-- トップ画像 -->
+  <img
+    src="images/logo.top.png"
+    alt="ミアレ男マッチング診断"
+    class="top-image"
+  >
+
   <h2>マッチング診断</h2>
 
   <p>
     本編62話+番外編の中からあなたにぴったりの話を探そう！
   </p>
-</main>
 
-</body>
-</html>
+  <!-- A・Bの選択肢 -->
+  <div class="choices">
+
+    <a href="question/a.html">
+      <img src="images/botun-a.png" alt="A">
+    </a>
+
+    <a href="question/b.html">
+      <img src="images/botun-b.png" alt="B">
+    </a>
+
+  </div>
+
+  <!-- ピクスク会場に戻る -->
+  <div class="back-link">
+    <a href="ピクスク会場のURL">
+      <img src="images/picsqback.png" alt="ピクスク会場に戻る">
+    </a>
+  </div>
+
+</main>

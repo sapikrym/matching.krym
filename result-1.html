@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ミアレ男マッチング診断</title>
+
+<style>
+
+/* ページ全体 */
+body {
+  margin: 0;
+  padding: 30px 20px;
+  background-color: #FFBD59;
+  background-image: url("images/Kopfkino.png");
+  background-repeat: repeat-y;
+  background-position: center top;
+  background-size: 100% auto;
+  color: #292929;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+/* メイン部分 */
+main {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* 結果テキストボックス */
+.result-box {
+  width: 80%;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 25px 20px;
+  box-sizing: border-box;
+  background: rgba(20, 20, 20, 0.85);
+  border: 1px solid #b6a477;
+  border-radius: 4px;
+}
+
+.result-box p {
+  margin: 0;
+  color: #f2eadb;
+  font-size: 18px;
+  line-height: 1.8;
+  font-family: sans-serif;
+}
+
+
+/* もう一度遊ぶ画像 */
+.back-link {
+  margin: 50px auto 20px;
+}
+
+.back-link img {
+  display: block;
+  width: 300px;
+  max-width: 70%;
+  height: auto;
+  margin: 0 auto;
+}
+
+  /* 会場に戻る画像 */
+.back-link {
+  margin: 50px auto 20px;
+}
+
+.back-link img {
+  display: block;
+  width: 300px;
+  max-width: 70%;
+  height: auto;
+  margin: 0 auto;
+}
+
+   /* xにシェア */
+.share-x-button {
+  display: block;
+  width: 180px;
+  max-width: 60%;
+  height: auto;
+  margin: 20px auto;
+}
+
+
+/* スマートフォン */
+@media (max-width: 768px) {
+  body {
+    padding: 20px 12px;
+    background-size: 100% auto;
+  }
+
+  .result-box {
+    width: 90%;
+    padding: 22px 15px;
+  }
+
+  .result-box p {
+    font-size: 17px;
+  }
+
+  .choices {
+    gap: 20px;
+  }
+
+  .choices img {
+    width: 60px;
+  }
+}
+
+</style>
+</head>
+
+<body>
+
+<main>
+
+  <!-- 結果テキストボックス -->
+  <div class="question-box">
+    <p id="question">
+      黎明の女
+    </p>
+
+    <a
+  href="https://twitter.com/intent/tweet?text=ミアレ男マッチング診断の結果は『黎明の女』でした！&url=https%3A%2F%2Fsapikrym.github.io%2Fmatching.krym%2F"
+  target="_blank"
+  rel="noopener noreferrer"
+>
+  <img
+    src="images/share-x.png"
+    alt="Share on X"
+    class="share-button″
+  >
+</a>
+
+  <!-- もう一度遊ぶ -->
+  <div class="oncemore-link">
+    <a href="https://sapikrym.github.io/matching.krym/">
+      <img
+  src="images/oncemore.png"
+  alt="もう一度遊ぶ"
+>
+    </a>
+  </div>
+
+      <!-- 会場にもどる -->
+  <div class="bac-link">
+    <a href="りんく">
+      <img
+  src="images/picsqback.png"
+  alt="会場に戻る"
+>
+    </a>
+  </div>
+    
+
+</main>
+
+</body>
+</html>

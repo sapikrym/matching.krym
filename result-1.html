@@ -1,140 +1,27 @@
 
-<!DOCTYPE html>
-<html lang="ja">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>ミアレ男マッチング診断</title>
-
-<style>
-
-/* ページ全体 */
-body {
-  margin: 0;
-  padding: 30px 20px;
-  background-color: #FFBD59;
-  background-image: url("images/Kopfkino.png");
-  background-repeat: repeat-y;
-  background-position: center top;
-  background-size: 100% auto;
-  color: #292929;
-  font-family: sans-serif;
-  text-align: center;
-}
-
-/* メイン部分 */
-main {
-  width: 100%;
-  max-width: 700px;
-  margin: 0 auto;
-  box-sizing: border-box;
-}
-
-/* 結果画像 */
-.result-top {
-  text-align: center;
-  width: 100%;
-  margin: 20px auto 5px;
-}
-
-.result-top img {
-  display: block;
-  width: 65%;
-  max-width: 400px;
-  height: auto;
-  margin: 0 auto;
-}
-
-/* 結果テキストボックス */
-.result-box {
-  width: 80%;
-  max-width: 500px;
-  margin: 5px auto 30px;
-  padding: 25px 20px;
-  box-sizing: border-box;
-  background: rgba(20, 20, 20, 0.85);
-  border: 1px solid #b6a477;
-  border-radius: 4px;
-}
-
-.result-box p {
-  margin: 0;
-  color: #f2eadb;
-  font-size: 18px;
-  line-height: 1.8;
-  font-family: sans-serif;
-}
-
-/* 小説の表紙画像 */
-.result-box img {
-  display: block;
-  width: 100%;
-  max-width: 300px;
-  height: auto;
-  margin: 0 auto 15px;
-  object-fit: contain;
-}
-
-/* 説明文 */
-.result-description {
-  color: #ffffff;
-  font-size: 15px;
-  line-height: 1.8;
-  margin: 15px 0 0;
-}
-
-/* 戻るボタン横並び */
-.back-buttons {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 12px;
-  width: 100%;
-  max-width: 650px;
-  margin: 30px auto 15px;
-}
-
-.back-buttons a {
-  display: block;
-  flex: 1;
-  min-width: 0;
-}
-
-.back-buttons img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-
-/* Xシェア・Wavebox共通 */
-.share-x-button,
-.wavebox {
+/* Xシェア */
+.share-x-button {
   display: block;
   width: 200px;
   height: 80px;
-  object-fit: contain;
+  object-fit: fill;
   margin: 20px auto;
 }
 
-/* Waveboxリンク */
+/* Wavebox */
 .wavebox-link {
   display: block;
   width: 200px;
+  height: 80px;
   margin: 20px auto 30px;
 }
 
-/* スマートフォン */
-@media (max-width: 768px) {
-  .share-x-button,
-  .wavebox {
-    width: 200px;
-    max-width: 80%;
-    height: 80px;
-  }
+.wavebox {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
 }
-
 
 /* スマートフォン */
 @media (max-width: 768px) {
@@ -170,80 +57,11 @@ main {
     flex: 1;
   }
 
-</style>
-</head>
+  .share-x-button,
+  .wavebox-link {
+    width: 200px;
+    max-width: 80%;
+    height: 80px;
+  }
 
-<body>
-
-<main>
-
-  <!-- 結果画像 -->
-  <div class="result-top">
-    <img src="https://sapikrym.github.io/matching.krym/images/result.png" alt="診断結果">
-  </div>
-
-  <!-- 結果テキストボックス -->
-  <div class="result-box">
-
-    <p id="result">
-      <a href="https://www.pixiv.net/novel/show.php?id=26625450">
-        <img src="images/miotoko.jpg" alt="黎明の女">
-      </a>
-
-      <font size="5">黎明の女</font>
-    </p>
-
-    <p class="result-description">
-      100万字続いた長編の記念すべき第一話。
-      <br>
-      二人がどうして出会ったのか、これからどうなっていくのか。
-      <br>
-      ちょっと普通ではない二人の日常が見えてきます。
-    </p>
-
-  </div>
-
-  <!-- Xにシェア -->
-  <a
-    href="https://twitter.com/intent/tweet?text=ミアレ男マッチング診断の結果は『黎明の女』でした！&url=https%3A%2F%2Fsapikrym.github.io%2Fmatching.krym%2F"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    <img
-      src="images/share-x.png"
-      alt="Share on X"
-      class="share-x-button"
-    >
-  </a>
-
-  <!-- 戻るボタン横並び -->
-  <div class="back-buttons">
-
-    <a href="https://sapikrym.github.io/matching.krym/">
-      <img src="images/once more.png" alt="もう一度遊ぶ">
-    </a>
-
-    <a href="https://pictsquare.net/events/confirm_stage2/qyf8v9g9mfrhl5sdm0ug50rk41wg8sf0">
-      <img src="images/picsqback.png" alt="会場にもどる">
-    </a>
-
-  </div>
-
-  <!-- Wavebox -->
-  <a
-    href="https://wavebox.me/wave/a9jtpvjbvfrt0nxq/"
-    class="wavebox-link"
-    target="_blank"
-    rel="noopener noreferrer"
-  >
-    <img
-      src="images/wavebox.png"
-      alt="Wavebox"
-      class="wavebox"
-    >
-  </a>
-
-</main>
-
-</body>
-</html>
+}

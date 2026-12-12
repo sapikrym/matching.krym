@@ -31,12 +31,13 @@ main {
   box-sizing: border-box;
 }
 
-  .result-top {
+/* 結果画像 */
+.result-top {
   text-align: center;
   width: 100%;
-  margin: 20px auto;
+  margin: 20px auto 5px;
 }
-/* 結果画像 */
+
 .result-top img {
   display: block;
   width: 65%;
@@ -49,7 +50,7 @@ main {
 .result-box {
   width: 80%;
   max-width: 500px;
-  margin: 40px auto;
+  margin: 5px auto 30px;
   padding: 25px 20px;
   box-sizing: border-box;
   background: rgba(20, 20, 20, 0.85);
@@ -65,7 +66,7 @@ main {
   font-family: sans-serif;
 }
 
-  /* 小説の表紙画像 */
+/* 小説の表紙画像 */
 .result-box img {
   display: block;
   width: 100%;
@@ -75,39 +76,14 @@ main {
   object-fit: contain;
 }
 
-
-/* 2つのバナーを横並び */
-.back-buttons {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 10px;
-  width: 100%;
-  max-width: 500px;
-  margin: 40px auto;
+/* 説明文 */
+.result-description {
+  color: #ffffff;
+  font-size: 15px;
+  line-height: 1.8;
+  margin: 15px 0 0;
 }
 
-.back-buttons a {
-  display: block;
-  width: 100%;
-}
-
-.back-buttons img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
-
-/* スマホ */
-@media (max-width: 768px) {
-  .back-buttons {
-    gap: 8px;
-  }
-
-  .back-buttons a {
-    width: 100%;
-  }
-  
 /* Xにシェア */
 .share-x-button {
   display: block;
@@ -118,12 +94,42 @@ main {
   object-fit: contain;
 }
 
+/* 戻るボタン横並び */
+.back-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 600px;
+  margin: 30px auto 15px;
+}
+
+.back-buttons a {
+  display: block;
+  width: 50%;
+}
+
+.back-buttons img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Wavebox */
+.wavebox {
+  display: block;
+  width: 75%;
+  max-width: 450px;
+  height: auto;
+  margin: 15px auto 30px;
+}
 
 /* スマートフォン */
 @media (max-width: 768px) {
-  .result-box img {
-    width: 85%;
-    max-width: 250px;
+
+  .result-top img {
+    width: 65%;
   }
 
   .result-box {
@@ -131,16 +137,30 @@ main {
     padding: 22px 15px;
   }
 
+  .result-box img {
+    width: 85%;
+    max-width: 250px;
+  }
+
   .result-box p {
     font-size: 17px;
   }
 
-  .choices {
-    gap: 20px;
+  .result-description {
+    font-size: 14px;
   }
 
-  .choices img {
-    width: 60px;
+  .back-buttons {
+    gap: 8px;
+    width: 100%;
+  }
+
+  .back-buttons a {
+    width: 50%;
+  }
+
+  .wavebox {
+    width: 90%;
   }
 }
 
@@ -148,53 +168,73 @@ main {
 </head>
 
 <body>
+
 <main>
- <!-- 結果画像 -->
+
+  <!-- 結果画像 -->
   <div class="result-top">
-  <img src="images/result.png" alt="診断結果">
-</div>
-<!-- 結果テキストボックス -->
+    <img src="https://sapikrym.github.io/matching.krym/images/result.png" alt="診断結果">
+  </div>
+
+  <!-- 結果テキストボックス -->
   <div class="result-box">
+
     <p id="result">
       <a href="https://www.pixiv.net/novel/show.php?id=26625450">
-      <img
-  src="images/miotoko.jpg"
-  alt="黎明の女"
-></a>
-     <br>
+        <img src="images/miotoko.jpg" alt="黎明の女">
+      </a>
+
       <font size="5">黎明の女</font>
     </p>
 
-  <font color=fffff><br>100万字続いた長編の記念すべき第一話。
-  <br>二人がどうして出会ったのか、これからどうなっていくのか。
-  <br>ちょっと普通ではない二人の日常が見えてきます。</font></p>
+    <p class="result-description">
+      100万字続いた長編の記念すべき第一話。
+      <br>
+      二人がどうして出会ったのか、これからどうなっていくのか。
+      <br>
+      ちょっと普通ではない二人の日常が見えてきます。
+    </p>
 
-    </div>
-    <a
-  href="https://twitter.com/intent/tweet?text=ミアレ男マッチング診断の結果は『黎明の女』でした！&url=https%3A%2F%2Fsapikrym.github.io%2Fmatching.krym%2F"
-  target="_blank"
-  rel="noopener noreferrer"
->
-  <img
-    src="images/share-x.png"
-    alt="Share on X"
-    class="share-x-button"
+  </div>
+
+  <!-- Xにシェア -->
+  <a
+    href="https://twitter.com/intent/tweet?text=ミアレ男マッチング診断の結果は『黎明の女』でした！&url=https%3A%2F%2Fsapikrym.github.io%2Fmatching.krym%2F"
+    target="_blank"
+    rel="noopener noreferrer"
   >
-</a>
-
-<!-- 戻るボタン横並び -->
-<div class="back-buttons">
-
-  <!-- もう一度遊ぶ -->
-  <a href="https://sapikrym.github.io/matching.krym/">
-    <img src="images/once more.png" alt="もう一度遊ぶ">
-  </a>
-  <!-- 会場にもどる -->
-  <a href="https://pictsquare.net/events/confirm_stage2/qyf8v9g9mfrhl5sdm0ug50rk41wg8sf0">
-    <img src="images/picsqback.png" alt="会場にもどる">
+    <img
+      src="images/share-x.png"
+      alt="Share on X"
+      class="share-x-button"
+    >
   </a>
 
-</div>
+  <!-- 戻るボタン横並び -->
+  <div class="back-buttons">
+
+    <!-- もう一度遊ぶ -->
+    <a href="https://sapikrym.github.io/matching.krym/">
+      <img src="images/once more.png" alt="もう一度遊ぶ">
+    </a>
+
+    <!-- 会場にもどる -->
+    <a href="https://pictsquare.net/events/confirm_stage2/qyf8v9g9mfrhl5sdm0ug50rk41wg8sf0">
+      <img src="images/picsqback.png" alt="会場にもどる">
+    </a>
+
+  </div>
+
+  <!-- Wavebox -->
+  <a href="https://wavebox.me/wave/a9jtpvjbvfrt0nxq/" target="_blank" rel="noopener noreferrer">
+    <img
+      src="images/wavebox.png"
+      alt="Wavebox"
+      class="wavebox"
+    >
+  </a>
+
 </main>
+
 </body>
 </html>

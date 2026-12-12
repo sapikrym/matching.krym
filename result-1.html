@@ -84,15 +84,6 @@ main {
   margin: 15px 0 0;
 }
 
-/* Xシェア */
-.share-x-button {
-  display: block;
-  width: 200px;
-  max-width: 80%;
-  height: auto;
-  margin: 20px auto;
-}
-
 /* 戻るボタン横並び */
 .back-buttons {
   display: flex;
@@ -116,19 +107,34 @@ main {
   height: auto;
 }
 
-/* Wavebox：Xシェアと同じ幅 */
+
+/* Xシェア・Wavebox共通 */
+.share-x-button,
+.wavebox {
+  display: block;
+  width: 200px;
+  height: 80px;
+  object-fit: contain;
+  margin: 20px auto;
+}
+
+/* Waveboxリンク */
 .wavebox-link {
   display: block;
   width: 200px;
-  max-width: 80%;
   margin: 20px auto 30px;
 }
 
-.wavebox {
-  display: block;
-  width: 100%;
-  height: auto;
+/* スマートフォン */
+@media (max-width: 768px) {
+  .share-x-button,
+  .wavebox {
+    width: 200px;
+    max-width: 80%;
+    height: 80px;
+  }
 }
+
 
 /* スマートフォン */
 @media (max-width: 768px) {
@@ -163,13 +169,6 @@ main {
   .back-buttons a {
     flex: 1;
   }
-
-  .share-x-button,
-  .wavebox-link {
-    width: 200px;
-    max-width: 80%;
-  }
-}
 
 </style>
 </head>

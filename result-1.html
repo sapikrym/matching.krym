@@ -51,6 +51,16 @@ main {
   font-family: sans-serif;
 }
 
+  /* 小説の表紙画像 */
+.result-box img {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  margin: 0 auto 15px;
+  object-fit: contain;
+}
+
 
 /* もう一度遊ぶ画像 */
 .oncemore-link {
@@ -92,9 +102,9 @@ main {
 
 /* スマートフォン */
 @media (max-width: 768px) {
-  body {
-    padding: 20px 12px;
-    background-size: 100% auto;
+  .result-box img {
+    width: 85%;
+    max-width: 250px;
   }
 
   .result-box {

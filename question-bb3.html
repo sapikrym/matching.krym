@@ -1,4 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+<title>ミアレ男マッチング診断</title>
+
+<style>
+
+/* ページ全体 */
+body {
+  margin: 0;
+  padding: 30px 20px;
+  background-color: #FFBD59;
+  background-image: url("images/Kopfkino.png");
+  background-repeat: repeat-y;
+  background-position: center top;
+  background-size: 100% auto;
+  color: #292929;
+  font-family: sans-serif;
+  text-align: center;
+}
+
+/* メイン部分 */
+main {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+/* 質問テキストボックス */
+.question-box {
+  width: 80%;
+  max-width: 500px;
+  margin: 40px auto;
+  padding: 25px 20px;
+  box-sizing: border-box;
+  background: rgba(20, 20, 20, 0.85);
+  border: 1px solid #b6a477;
+  border-radius: 4px;
+}
+
+.question-box p {
+  margin: 0;
+  color: #f2eadb;
+  font-size: 18px;
+  line-height: 1.8;
+  font-family: sans-serif;
+}
+
+/* A・Bボタン */
+.choices {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin: 30px auto;
+}
+
+.choices img {
+  display: block;
+  width: 300px;
+  height: auto;
+}
+
+/* 会場に戻る画像 */
+.back-link {
+  margin: 50px auto 20px;
+}
+
+.back-link img {
+  display: block;
+  width: 300px;
   max-width: 70%;
   height: auto;
   margin: 0 auto;

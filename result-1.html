@@ -84,33 +84,13 @@ main {
   margin: 15px 0 0;
 }
 
-/* Xにシェア */
+/* Xシェア */
 .share-x-button {
   display: block;
   width: 200px;
   max-width: 80%;
   height: auto;
   margin: 20px auto;
-  object-fit: contain;
-}
-
-
-/* 3つのバナー共通サイズ */
-.back-buttons a,
-.wavebox-link {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: calc(50% - 6px);
-  height: 120px;
-}
-
-.back-buttons img,
-.wavebox {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: contain;
 }
 
 /* 戻るボタン横並び */
@@ -120,31 +100,35 @@ main {
   align-items: center;
   gap: 12px;
   width: 100%;
-  max-width: 600px;
+  max-width: 650px;
   margin: 30px auto 15px;
 }
 
-/* Wavebox */
+.back-buttons a {
+  display: block;
+  flex: 1;
+  min-width: 0;
+}
+
+.back-buttons img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Wavebox：Xシェアと同じ幅 */
 .wavebox-link {
-  margin: 15px auto 30px;
+  display: block;
+  width: 200px;
+  max-width: 80%;
+  margin: 20px auto 30px;
 }
 
-/* スマートフォン */
-@media (max-width: 768px) {
-  .back-buttons {
-    gap: 8px;
-  }
-
-  .back-buttons a,
-  .wavebox-link {
-    height: 85px;
-  }
-
-  .back-buttons a {
-    width: calc(50% - 4px);
-  }
+.wavebox {
+  display: block;
+  width: 100%;
+  height: auto;
 }
-
 
 /* スマートフォン */
 @media (max-width: 768px) {
@@ -177,11 +161,13 @@ main {
   }
 
   .back-buttons a {
-    width: 50%;
+    flex: 1;
   }
 
-  .wavebox {
-    width: 90%;
+  .share-x-button,
+  .wavebox-link {
+    width: 200px;
+    max-width: 80%;
   }
 }
 
@@ -234,30 +220,30 @@ main {
   <!-- 戻るボタン横並び -->
   <div class="back-buttons">
 
-    <!-- もう一度遊ぶ -->
     <a href="https://sapikrym.github.io/matching.krym/">
       <img src="images/once more.png" alt="もう一度遊ぶ">
     </a>
 
-    <!-- 会場にもどる -->
     <a href="https://pictsquare.net/events/confirm_stage2/qyf8v9g9mfrhl5sdm0ug50rk41wg8sf0">
       <img src="images/picsqback.png" alt="会場にもどる">
     </a>
 
   </div>
 
-
-<!-- Wavebox -->
-<a href="https://wavebox.me/wave/a9jtpvjbvfrt0nxq/" 
-   class="wavebox-link"
-   target="_blank"
-   rel="noopener noreferrer">
-  <img
-    src="images/wavebox.png"
-    alt="Wavebox"
-    class="wavebox"
+  <!-- Wavebox -->
+  <a
+    href="https://wavebox.me/wave/a9jtpvjbvfrt0nxq/"
+    class="wavebox-link"
+    target="_blank"
+    rel="noopener noreferrer"
   >
-</a>
+    <img
+      src="images/wavebox.png"
+      alt="Wavebox"
+      class="wavebox"
+    >
+  </a>
+
 </main>
 
 </body>

@@ -1,10 +1,10 @@
-/* 結果ボックス */
+
+/* 結果テキストボックス */
 .result-box {
-  position: relative;
   width: 80%;
   max-width: 500px;
   margin: 5px auto 30px;
-  padding: 65px 20px 85px;
+  padding: 25px 20px;
   box-sizing: border-box;
   background: rgba(20, 20, 20, 0.85);
   border: 1px solid #b6a477;
@@ -20,8 +20,17 @@
   font-family: sans-serif;
 }
 
-/* 表紙画像 */
-.result-box img {
+/* 装飾ライン */
+.result-box img.box-line {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* 小説の表紙画像 */
+.result-box img:not(.box-line) {
   display: block;
   width: 100%;
   max-width: 300px;
@@ -30,46 +39,29 @@
   object-fit: contain;
 }
 
+/* 結果タイトルと上ラインの間隔 */
+.result-box #result {
+  padding-top: 20px;
+}
+
 /* 説明文 */
 .result-box .result-description {
   color: #ffffff;
   font-size: 13px;
   line-height: 1.8;
-  margin: 15px 0 0;
+  margin: 15px 0 20px;
   white-space: normal;
   overflow-wrap: break-word;
-}
-
-/* 上下の飾りライン */
-.result-box::before,
-.result-box::after {
-  content: "";
-  position: absolute;
-  left: 6%;
-  width: 88%;
-  height: 28px;
-  background-image: url("images/marky.PNG");
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: 100% 100%;
-}
-
-.result-box::before {
-  top: 10px;
-}
-
-.result-box::after {
-  bottom: 10px;
 }
 
 /* スマートフォン */
 @media screen and (max-width: 768px) {
   .result-box {
     width: 90%;
-    padding: 65px 20px 85px;
+    padding: 5px 20px;
   }
 
-  .result-box img {
+  .result-box img:not(.box-line) {
     width: 75%;
     max-width: 250px;
   }

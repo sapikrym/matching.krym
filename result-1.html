@@ -74,6 +74,8 @@ main {
   margin: 10px auto;
 }
 
+
+
 /* 小説の表紙画像 */
 .result-box img {
   display: block;
@@ -174,6 +176,30 @@ main {
 .wavebox-link {
   width: 280px;
   max-width: 90%;
+}
+
+/* 上下のラインをボックスの端に寄せる */
+.result-box {
+  padding: 5px 20px;
+}
+
+/* ラインの余白をなくす */
+.result-box img.box-line {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+  margin: 0 auto;
+}
+
+/* ラインと表紙の間隔 */
+.result-box #result {
+  padding-top: 20px;
+}
+
+/* 説明文と下のラインの間隔 */
+.result-box .result-description {
+  margin: 15px 0 20px;
 }
 </style>
 </head>

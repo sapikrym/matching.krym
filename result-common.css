@@ -3,7 +3,7 @@
   width: 80%;
   max-width: 500px;
   margin: 5px auto 30px;
-  padding: 5px 20px;
+  padding: 0 20px;
   box-sizing: border-box;
   background: rgba(20, 20, 20, 0.85);
   border: 1px solid #b6a477;
@@ -34,7 +34,7 @@
   color: #ffffff;
   font-size: 13px;
   line-height: 1.8;
-  margin: 15px 0 20px;
+  margin: 5px 0 0;
   white-space: normal;
   overflow-wrap: break-word;
 }
@@ -60,16 +60,16 @@
   margin-top: 0;
 }
 
-/* ラインと表紙の間隔 */
+/* 上ラインと表紙の間隔 */
 .result-box #result {
-  padding-top: 20px;
+  padding-top: 5px;
 }
 
 /* スマートフォン */
 @media screen and (max-width: 768px) {
   .result-box {
     width: 90%;
-    padding: 5px 20px;
+    padding: 0 20px;
   }
 
   .result-box img {

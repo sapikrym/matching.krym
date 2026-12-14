@@ -1,0 +1,31 @@
+/* 結果説明文 */
+.result-description {
+  color: #ffffff;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 15px 0 0;
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+/* 結果ボックス */
+.result-box {
+  width: 80%;
+  max-width: 500px;
+  margin: 5px auto 30px;
+  padding: 5px 20px;
+  box-sizing: border-box;
+  background: rgba(20, 20, 20, 0.85);
+  border: 1px solid #b6a477;
+  border-radius: 4px;
+}
+.box-line {
+
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  height: auto;
+  margin: 10px auto;
+}
+
+

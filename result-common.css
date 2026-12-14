@@ -19,7 +19,7 @@
 .result-box {
   width: 80%;
   max-width: 500px;
-  margin: 0 auto 30px;
+  margin: 0 auto 0px;
   padding: 25px 20px;
   box-sizing: border-box;
   background: rgba(20, 20, 20, 0.85);

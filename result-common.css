@@ -1,9 +1,10 @@
 /* 結果ボックス */
 .result-box {
+  position: relative;
   width: 80%;
   max-width: 500px;
   margin: 5px auto 30px;
-  padding: 0 20px;
+  padding: 65px 20px 85px;
   box-sizing: border-box;
   background: rgba(20, 20, 20, 0.85);
   border: 1px solid #b6a477;
@@ -34,7 +35,7 @@
   color: #ffffff;
   font-size: 13px;
   line-height: 1.8;
-  margin: 5px 0 0;
+  margin: 15px 0 0;
   white-space: normal;
   overflow-wrap: break-word;
 }
@@ -43,9 +44,10 @@
 .result-box::before,
 .result-box::after {
   content: "";
-  display: block;
-  width: 100%;
-  height: 20px;
+  position: absolute;
+  left: 6%;
+  width: 88%;
+  height: 28px;
   background-image: url("images/marky.PNG");
   background-repeat: no-repeat;
   background-position: center;
@@ -53,23 +55,18 @@
 }
 
 .result-box::before {
-  margin-bottom: 0;
+  top: 10px;
 }
 
 .result-box::after {
-  margin-top: 0;
-}
-
-/* 上ラインと表紙の間隔 */
-.result-box #result {
-  padding-top: 5px;
+  bottom: 10px;
 }
 
 /* スマートフォン */
 @media screen and (max-width: 768px) {
   .result-box {
     width: 90%;
-    padding: 0 20px;
+    padding: 65px 20px 85px;
   }
 
   .result-box img {

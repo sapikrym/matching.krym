@@ -1,19 +1,37 @@
 
-/* 結果テキストボックス */
+/* =========================
+   マーキー看板・装飾ライン
+========================= */
+
+.box-line {
+  display: block;
+  width: 90%;
+  max-width: 500px;
+  height: auto;
+  margin: 10px auto;
+}
+
+
+/* =========================
+   結果テキストボックス
+========================= */
+
 .result-box {
   width: 80%;
   max-width: 500px;
-  margin: 5px auto 30px;
+  margin: 5px auto 5px;
   padding: 25px 20px;
   box-sizing: border-box;
   background: rgba(20, 20, 20, 0.85);
   border: 1px solid #b6a477;
   border-radius: 4px;
-  position: relative;
-  overflow: visible;
 }
 
-/* ボックス内の文章 */
+
+/* =========================
+   ボックス内の文章
+========================= */
+
 .result-box p {
   margin: 0;
   color: #f2eadb;
@@ -22,31 +40,11 @@
   font-family: sans-serif;
 }
 
-/* 上下の装飾ライン */
-.result-box img.box-line {
-  display: block;
-  position: relative;
-  z-index: 2;
-  width: calc(100% + 48px);
-  max-width: none;
-  height: auto;
-  margin-left: -24px;
-  margin-right: -24px;
-}
 
-/* 上ライン */
-.result-box > img.box-line:first-of-type {
-  transform: translateY(-20px);
-  margin-bottom: -20px;
-}
+/* =========================
+   小説の表紙画像
+========================= */
 
-/* 下ライン */
-.result-box > img.box-line:last-of-type {
-  transform: translateY(20px);
-  margin-top: -20px;
-}
-
-/* 小説の表紙画像 */
 .result-box img:not(.box-line) {
   display: block;
   width: 100%;
@@ -56,12 +54,20 @@
   object-fit: contain;
 }
 
-/* 結果タイトル */
+
+/* =========================
+   結果タイトル
+========================= */
+
 .result-box #result {
   padding-top: 20px;
 }
 
-/* 説明文 */
+
+/* =========================
+   説明文
+========================= */
+
 .result-box .result-description {
   color: #ffffff;
   font-size: 13px;
@@ -71,8 +77,19 @@
   overflow-wrap: break-word;
 }
 
-/* スマートフォン */
+
+/* =========================
+   スマートフォン
+========================= */
+
 @media screen and (max-width: 768px) {
+
+  .box-line {
+    width: 90%;
+    max-width: 450px;
+    margin: 8px auto;
+  }
+
   .result-box {
     width: 90%;
     padding: 5px 20px;
@@ -90,4 +107,5 @@
   .result-box .result-description {
     font-size: 13px;
   }
+
 }

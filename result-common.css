@@ -13,19 +13,31 @@
   width: 80%;
   max-width: 500px;
   margin: 5px auto 30px;
-  padding: 5px 20px;
+  padding: 25px 20px;
   box-sizing: border-box;
   background: rgba(20, 20, 20, 0.85);
   border: 1px solid #b6a477;
   border-radius: 4px;
+  position: relative;
 }
-.box-line {
 
+/* 上下の飾りライン */
+.result-box::before,
+.result-box::after {
+  content: "";
   display: block;
   width: 100%;
-  max-width: 600px;
-  height: auto;
-  margin: 10px auto;
+  height: 20px;
+  background-image: url("images/marky.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% 100%;
 }
 
+.result-box::before {
+  margin-bottom: 15px;
+}
 
+.result-box::after {
+  margin-top: 20px;
+}

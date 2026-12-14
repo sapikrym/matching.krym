@@ -94,8 +94,8 @@
 
 /* ボックス上下の余白を詰める */
 .result-box {
-  padding-top: 5px;
-  padding-bottom: 5px;
+  padding-top: 3px;
+  padding-bottom: 3px;
 }
 
 /* 上ラインと表紙の間隔 */

@@ -9,6 +9,8 @@
   background: rgba(20, 20, 20, 0.85);
   border: 1px solid #b6a477;
   border-radius: 4px;
+  position: relative;
+  overflow: visible;
 }
 
 /* ボックス内の文章 */
@@ -20,13 +22,28 @@
   font-family: sans-serif;
 }
 
-/* 装飾ライン */
+/* 上下の装飾ライン */
 .result-box img.box-line {
   display: block;
-  width: 100%;
+  position: relative;
+  z-index: 2;
+  width: calc(100% + 48px);
   max-width: none;
   height: auto;
-  margin: 0 auto;
+  margin-left: -24px;
+  margin-right: -24px;
+}
+
+/* 上ライン */
+.result-box > img.box-line:first-of-type {
+  transform: translateY(-20px);
+  margin-bottom: -20px;
+}
+
+/* 下ライン */
+.result-box > img.box-line:last-of-type {
+  transform: translateY(20px);
+  margin-top: -20px;
 }
 
 /* 小説の表紙画像 */
@@ -39,7 +56,7 @@
   object-fit: contain;
 }
 
-/* 結果タイトルと上ラインの間隔 */
+/* 結果タイトル */
 .result-box #result {
   padding-top: 20px;
 }
@@ -61,95 +78,16 @@
     padding: 5px 20px;
   }
 
+  .result-box p {
+    font-size: 18px;
+  }
+
   .result-box img:not(.box-line) {
     width: 75%;
     max-width: 250px;
   }
 
-  .result-box p {
-    font-size: 17px;
-  }
-
   .result-box .result-description {
     font-size: 13px;
   }
-
-  /* 文字サイズをresult-1に合わせる */
-.result-box p {
-  font-size: 18px;
-}
-
-.result-box .result-description {
-  font-size: 13px;
-}
-
-/* ラインをボックスのふちまで広げる */
-.result-box img.box-line {
-  width: calc(100% + 40px);
-  max-width: none;
-  height: auto;
-  margin-left: -20px;
-  margin-right: -20px;
-}
-
-/* ボックスの上下余白をゼロに */
-.result-box {
-  padding-top: 0;
-  padding-bottom: 0;
-}
-
-/* ラインを上下左右とも枠に密着 */
-.result-box img.box-line {
-  display: block;
-  width: calc(100% + 40px);
-  max-width: none;
-  height: auto;
-  margin: 0 -20px;
-}
-
-/* 上ラインと表紙の間隔 */
-.result-box #result {
-  padding-top: 20px;
-}
-
-/* 説明文と下ラインの間隔 */
-.result-box .result-description {
-  margin-bottom: 20px;
-}
-
-/* スマホ */
-@media screen and (max-width: 768px) {
-  .result-box {
-    padding-top: 0;
-    padding-bottom: 0;
-  }
-
-  /* ラインをボックスの枠にかぶせる */
-.result-box {
-  position: relative;
-  overflow: visible;
-}
-
-/* 上下ライン */
-.result-box img.box-line {
-  position: relative;
-  z-index: 2;
-  width: calc(100% + 40px);
-  max-width: none;
-  height: auto;
-  margin-left: -20px;
-  margin-right: -20px;
-}
-
-/* 上ラインを上方向へ */
-.result-box img.box-line:first-of-type {
-  transform: translateY(-15px);
-  margin-bottom: -15px;
-}
-
-/* 下ラインを下方向へ */
-.result-box img.box-line:last-of-type {
-  transform: translateY(15px);
-  margin-top: -15px;
-}
 }

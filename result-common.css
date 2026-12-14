@@ -73,4 +73,49 @@
   .result-box .result-description {
     font-size: 13px;
   }
+
+  /* 文字サイズをresult-1に合わせる */
+.result-box p {
+  font-size: 18px;
+}
+
+.result-box .result-description {
+  font-size: 13px;
+}
+
+/* ラインをボックスのふちまで広げる */
+.result-box img.box-line {
+  width: calc(100% + 40px);
+  max-width: none;
+  height: auto;
+  margin-left: -20px;
+  margin-right: -20px;
+}
+
+/* ボックス上下の余白を詰める */
+.result-box {
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+/* 上ラインと表紙の間隔 */
+.result-box #result {
+  padding-top: 20px;
+}
+
+/* 説明文と下ラインの間隔 */
+.result-box .result-description {
+  margin-bottom: 20px;
+}
+
+/* スマホ */
+@media screen and (max-width: 768px) {
+  .result-box p {
+    font-size: 17px;
+  }
+
+  .result-box .result-description {
+    font-size: 13px;
+  }
+}
 }

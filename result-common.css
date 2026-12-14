@@ -1,24 +1,42 @@
-/* 結果説明文 */
-.result-description {
-  color: #ffffff;
-  font-size: 12px;
-  line-height: 1.5;
-  margin: 15px 0 0;
-  white-space: normal;
-  overflow-wrap: break-word;
-}
-
 /* 結果ボックス */
 .result-box {
   width: 80%;
   max-width: 500px;
   margin: 5px auto 30px;
-  padding: 25px 20px;
+  padding: 5px 20px;
   box-sizing: border-box;
   background: rgba(20, 20, 20, 0.85);
   border: 1px solid #b6a477;
   border-radius: 4px;
-  position: relative;
+}
+
+/* ボックス内の文章 */
+.result-box p {
+  margin: 0;
+  color: #f2eadb;
+  font-size: 18px;
+  line-height: 1.8;
+  font-family: sans-serif;
+}
+
+/* 表紙画像 */
+.result-box img {
+  display: block;
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  margin: 0 auto 15px;
+  object-fit: contain;
+}
+
+/* 説明文 */
+.result-box .result-description {
+  color: #ffffff;
+  font-size: 13px;
+  line-height: 1.8;
+  margin: 15px 0 20px;
+  white-space: normal;
+  overflow-wrap: break-word;
 }
 
 /* 上下の飾りライン */
@@ -35,9 +53,35 @@
 }
 
 .result-box::before {
-  margin-bottom: 15px;
+  margin-bottom: 0;
 }
 
 .result-box::after {
-  margin-top: 20px;
+  margin-top: 0;
+}
+
+/* ラインと表紙の間隔 */
+.result-box #result {
+  padding-top: 20px;
+}
+
+/* スマートフォン */
+@media screen and (max-width: 768px) {
+  .result-box {
+    width: 90%;
+    padding: 5px 20px;
+  }
+
+  .result-box img {
+    width: 75%;
+    max-width: 250px;
+  }
+
+  .result-box p {
+    font-size: 17px;
+  }
+
+  .result-box .result-description {
+    font-size: 13px;
+  }
 }
